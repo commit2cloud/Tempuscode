@@ -1,5 +1,7 @@
 #include <stdio.h>
+#ifndef __APPLE__
 #include <stdio_ext.h>
+#endif
 #include <stdbool.h>
 #include <stdint.h>
 #include <time.h>
@@ -74,7 +76,12 @@ static void
 send_recovery_email(char *email, const char *code)
 {
     FILE *mailer = popen("/usr/sbin/sendmail -t", "w");
+#ifdef __APPLE__
+    // macOS doesn't have __fwritable, just check if mailer is not NULL
+    if (!mailer) {
+#else
     if (!mailer || !__fwritable(mailer)) {
+#endif
         errlog("Mailer could not be opened!");
         return;
     }

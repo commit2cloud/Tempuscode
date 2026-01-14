@@ -24,7 +24,9 @@
 #include <libpq-fe.h>
 #include <libxml/parser.h>
 #include <glib.h>
+#ifndef __APPLE__
 #include <backtrace.h>
+#endif
 
 #include "structs.h"
 #include "utils.h"
@@ -232,6 +234,7 @@ bt_error(void *data, const char *msg, int errnum)
     exit(-1);
 }
 
+#ifndef __APPLE__
 struct backtrace_state *bt_state;
 
 void
@@ -239,6 +242,14 @@ backtrace_init(void)
 {
     bt_state = backtrace_create_state("/proc/self/exe", false, bt_error, NULL);
 }
+#else
+// macOS doesn't have libbacktrace
+void
+backtrace_init(void)
+{
+    // No-op on macOS
+}
+#endif
 
 void
 errlog(const char *fmt, ...)
@@ -258,7 +269,9 @@ errlog(const char *fmt, ...)
     // Add the backtrace to the file logging
     sb_sprintf(&sb, "\n");
 
+#ifndef __APPLE__
     backtrace_full(bt_state, 1, bt_callback, bt_error, &sb);
+#endif
 
     mlog(ROLE_NOONE, LVL_AMBASSADOR, NRM, true, "%s", sb.str);
 }

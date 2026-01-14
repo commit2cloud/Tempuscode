@@ -55,8 +55,14 @@ strcpy_sl(char *dst, size_t size, const char *src)
         dst[0] = '\0';
         return 0;
     }
+#ifdef __APPLE__
+    // macOS doesn't have mempcpy, use memcpy instead
+    memcpy(dst, src, src_len);
+    dst[src_len] = '\0';
+#else
     char *cp = mempcpy(dst, src, src_len);
     *cp = '\0';
+#endif
     return src_len;
 }
 

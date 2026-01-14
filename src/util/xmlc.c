@@ -6,7 +6,9 @@
 #include <stdlib.h>
 #include <time.h>
 #include <ctype.h>
+#ifndef __APPLE__
 #include <malloc.h>
+#endif
 #include <sys/types.h>
 #include <libxml/parser.h>
 #include <errno.h>

@@ -29,7 +29,11 @@
 #include "strutil.h"
 
 #define __USE_GNU
+#ifdef __APPLE__
+#include <unistd.h>
+#else
 #include <crypt.h>
+#endif
 
 const char *ansi_levels[] = {
     "none",
@@ -593,6 +597,15 @@ account_delete_char(struct account *account, struct creature *ch)
 bool
 account_authenticate(struct account *account, const char *pw)
 {
+#ifdef __APPLE__
+    // macOS doesn't have crypt_r, use the non-reentrant crypt
+    if (account->password == NULL || *account->password == '\0') {
+        errlog("Account %s[%d] has NULL password. Setting to guess.",
+               account->name, account->id);
+        account_set_password(account, pw);
+    }
+    return streq(account->password, crypt(pw, account->password));
+#else
     struct crypt_data data = { .initialized = 0 };
 
     if (account->password == NULL || *account->password == '\0') {
@@ -601,6 +614,7 @@ account_authenticate(struct account *account, const char *pw)
         account_set_password(account, pw);
     }
     return streq(account->password, crypt_r(pw, account->password, &data));
+#endif
 }
 
 void

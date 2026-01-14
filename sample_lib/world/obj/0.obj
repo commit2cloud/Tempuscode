@@ -1,199 +1,34 @@
-#1
-locker strongbox box jail~
-a jail strongbox~
-A large strongbox is mounted here.~
+#0
+bug~
+a bug~
+This object is BAD!  If you see it, there must be a bug in the game.  Please
+report it immediately using the BUG command.~
 ~
-15 0 0 0 0
-0 0 0 0
-103 100 100
-0 0 0 0
-#10
-wagon~
-the horse drawn wagon~
-A large wooden wagon is here, drawn by two grey mares.~
-~
-30 e 0 0 0
-10 0 2 0
-80 100 100
-0 0 0 0
-E
-wagon mares horse horses~
-   The wagon rests upon two large wooden wheels, and appears to contain a
-load  of fresh hay.  A young farmer sits at the front of the wagon, holding
-the reins of the two grey horses which pull the wagon.  To jump onto the
-wagon,  type BOARD WAGON.
-~
-#11
-wagon window out~
-the wagon window~
-~
-~
-53 0 0 0 0
-10 0 10 0
-5 100 100
-0 0 0 0
-#12
-wagon door~
-the wagon door~
-~
-~
-54 0 0 0 0
-10 0 10 0
-0 100 100
-0 0 0 0
-#13
-wagon console~
-a wagon console~
-~
-~
-55 0 0 0 0
-10 0 10 -10
-0 100 100
-0 0 0 0
-#14
-blank object~
-the wagon engine~
-A blank object has been dropped here.~
-~
-31 0 0 0 0
-1000 1000 5 0
-0 100 100
-0 0 0 0
-#15
-mixed potion~
-a mixed potion~
-Some enterprising soul has mixed together a potion.~
-~
-10 dq 0 a 0
-0 0 0 0
-160 100 100
-0.500000 0 1 0
-#18
-mail paper letter piece~
-a piece of mail~
-A piece of mail has been left behind.~
-~
-16 0 0 ao 0
-0 0 0 0
-10 100 100
-0.010000 30 10000 0
-#19
-canvas mail bag~
-a mail bag~
-A canvas mail bag marked "C. P. S." is slumped over onto the floor.~
-~
-15 0 0 a 0
-0 0 0 0
-31 100 100
-1.000000 0 1 0
-#20
-quad damage quake~
-the Quad Damage~
-The Quad Damage hovers here, spinning slowly.~
-~
-8 cdq i a 0
-0 0 0 0
-103 100 100
-0.010000 0 1 0
-E
-quad damage quake~
-   The essence of magic has randomly converged here.  Glowing, pale blue
-strands of flowing energy loop and swell to create an artifact of obvious
-incalculable power.  The pale blue force forms an arc with pointed tips
-which point upward.  A sharp spike of the same energy drives straight
-downward through the arc and lies along the axis of the artifact's rotation.
-
-You feel an irresistable urge to pick it up.
-~
-#21
-blood some puddle~
-some blood~
-Some blood is here.~
-~
-0 0 0 0 0
+13 0 0 0
 0 0 0 0
 0 0 0
-0.010000 0 1 0
-#22
-ice some~
-some ice~
-Some ice is here covering everything.~
-NULL~
-0 0 0 0 0
-0 0 0 0
-164 0 0
-0.010000 0 1 0
-#23
-rift quantum flux~
-a quantum rift~
-A quantum rift in the fabric of spacetime has been opened here.~
-$n disappears into the rift.~
-35 abz 0 0 0
--1 1 0 0
-5 100 100
-0.010000 0 1 0
+0 0 0
+#1
+wings~
+a pair of wings~
+A pair of wings is sitting here.~
+~
+9 0 0 17
+6 0 0 0
+0 0 0
+0 0 200
+#10
+waybread bread~
+a waybread~
+Some waybread has been put here.~
+~
+19 g 0 1
+24 0 0 0
+0 0 0
+1 50 50
 E
-rift quantum flux~
-Sparkling threads of the universal spacetime reality form a
-small freestanding wall here. The threads, bits of quantum
-probability waves, quiver and hum like the strings of a musical
-instrument.  Bright motes of light drift off from the quasi-
-substantial threads only to drift off and vanish in bursts, like
-the explosions of tiny galaxies.  A flux in the wall of space,
-just big enough for you to squeeze through, appears between
-the quantum reality waves of spacetime.
+waybread bread~
+The waybread is the traditional feed of elves when travelling, they
+call it lembas.  It is said to refresh the weary traveler greatly.
 ~
-#75
-wafer moldy~
-a moldy wafer~
-A small, moldy wafer has been left here.~
-~
-19 0 0 ao 0
-3 5 0 2
-67 100 100
-0.250000 1 1 0
-#76
-wafer light holy~
-a holy wafer~
-A small, light wafer has been left.~
-~
-19 0 0 ao 0
-10 5 742 0
-63 100 100
-0.250000 1 1 0
-#77
-wafer dark unholy~
-an unholy wafer~
-A small, dark wafer has been left.~
-~
-19 0 0 ao 0
-10 5 741 0
-63 100 100
-0.250000 1 1 0
-#79
-red berry goodberry~
-a small, red berry~
-A small, red berry lies on the ground.~
-~
-19 g 0 ao 0
-12 10 16 0
-64 100 100
-0.125000 0 0 0
-#99
-scythe death~
-the Scythe of Death~
-The Scythe of Death rests heavily on the ground.~
-~
-5 dgnoA l an 0
-0 10 8 3
-116 19200 19200
-32 448000 8960 0
-E
-scythe death~
-It is a very heavy scythe.  The grey handle is made from hard wood and the
-long iron blade is completely smooth from countless years of use.  It feels
-cold to the touch.
-~
-A
-19 6
 $

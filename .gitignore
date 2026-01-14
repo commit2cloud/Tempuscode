@@ -21,3 +21,36 @@ pause
 syslog
 *.o
 *~
+# macOS
+.DS_Store
+
+# Additional build artifacts
+compile
+config.guess
+config.sub
+test-driver
+config.h
+config.log
+config.status
+stamp-h1
+
+# Server and conversion scripts
+server.log
+convert_*.py
+fix_*.py
+
+# Player data
+sample_lib/players/
+
+# Backups
+sample_lib/world/zon/backup_circlemud/
+
+# Generated files
+*.mini
+sample_lib/world/mob/olc/
+sample_lib/world/obj/olc/
+sample_lib/world/wld/olc/
+sample_lib/world/shp/
+
+# Logs
+sample_lib/log/*.log

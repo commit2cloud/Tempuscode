@@ -12,6 +12,7 @@
 #include <glib.h>
 #include <sys/stat.h>
 #include <locale.h>
+#include <limits.h>
 
 #include "utils.h"
 #include "constants.h"
@@ -162,7 +163,17 @@ main(int argc, char **argv)
         safe_exit(EXIT_FAILURE);
     }
 
+#ifdef __APPLE__
+    // macOS doesn't have canonicalize_file_name, use realpath instead
+    char resolved_path[PATH_MAX];
+    if (!realpath(dir, resolved_path)) {
+        perror("Fatal error resolving data directory path");
+        safe_exit(EXIT_FAILURE);
+    }
+    dir = strdup(resolved_path);  // Allocate on heap to match canonicalize_file_name behavior
+#else
     dir = canonicalize_file_name(dir);
+#endif
 
     if (chdir(dir) < 0) {
         perror("Fatal error changing to data directory");
