@@ -1,0 +1,277 @@
+#5600
+halfling villager citizen~
+a halfling villager~
+A cheerful halfling villager goes about their daily business.
+~
+   This typical halfling stands about three and a half feet tall, with
+a round, friendly face and slightly pointed ears.  They're dressed in
+comfortable, practical clothing in earth tones, and their feet are bare
+(as is proper for any respectable halfling).  Their curly hair is neatly
+kept, and they have the contented look of someone who enjoys simple
+pleasures like good food and comfortable chairs.
+~
+abln d 0 0 0 500 E
+17 4 2 10d10+180 2d4+2
+150 1500
+8 8 1
+E
+#5601
+halfling innkeeper barkeep~
+Rosie Goodbarrel the innkeeper~
+Rosie Goodbarrel stands behind the bar, polishing a glass.
+~
+   Rosie is a plump, rosy-cheeked halfling woman with laugh lines around
+her eyes and flour dust perpetually in her curly brown hair.  She runs
+the Prancing Pony with warmth and efficiency, knowing every customer by
+name and their favorite drink.  Her apron is stained with the day's work,
+and she moves with the practiced grace of someone who's been running a
+tavern for decades.
+~
+abln d 0 0 0 0 E
+18 3 2 10d12+200 2d5+3
+200 2000
+8 8 2
+E
+#5602
+halfling cook chef~
+the halfling head cook~
+The head cook bustles about the kitchen with practiced efficiency.
+~
+   This stout halfling woman is a whirlwind of culinary activity.  Her
+round face is flushed from the heat of the ovens, and her capable hands
+never stop moving - chopping, stirring, seasoning, tasting.  She wears
+a white apron stained with evidence of her craft, and her keen eyes miss
+nothing in her kitchen domain.  The delicious aromas that fill Bramblebrook
+are her doing.
+~
+abln d 0 0 0 100 E
+18 4 3 9d12+190 2d5+2
+180 1800
+8 8 2
+E
+#5603
+halfling smith blacksmith~
+Thorin Ironfoot the smith~
+Thorin Ironfoot works at his forge, hammer ringing against metal.
+~
+   Thorin is unusually tall for a halfling - nearly four feet! - and
+broader in the shoulders than most.  His muscular arms show years of
+working the forge, and his hands are calloused and strong.  Despite his
+robust build, he has the characteristic halfling cheerfulness, often
+humming as he works.  His beard is singed short from sparks, and he
+wears a leather apron covered in burn marks.
+~
+abln d 0 0 0 0 E
+19 2 2 11d12+220 2d6+4
+250 2500
+8 8 1
+E
+#5604
+halfling shopkeeper merchant~
+Milo Burrows the shopkeeper~
+Milo Burrows stands behind the counter, ready to assist customers.
+~
+   Milo is a thin, nervous halfling with sharp eyes and an impressive
+memory for inventory.  He wears spectacles perched on his nose and keeps
+a pencil tucked behind one ear.  Despite his anxious demeanor, he's
+honest in his dealings and takes pride in always having what customers
+need.  His clothes are neat but well-worn, and his pockets jingle with
+coins from the day's sales.
+~
+abln d 0 0 0 0 E
+17 3 3 9d11+180 2d4+2
+170 1700
+8 8 1
+E
+#5605
+halfling herbalist healer~
+Marigold Brandybuck the herbalist~
+Marigold Brandybuck tends carefully to her plants.
+~
+   This elderly halfling woman has silver hair bound in a neat bun and
+gentle, knowing eyes.  Her gnarled hands move with practiced grace among
+the plants, and she seems to communicate with them in some unspoken way.
+She wears practical gardening clothes with many pockets, each containing
+seeds, tools, or samples.  There's wisdom in her lined face and healing
+in her touch.
+~
+abln d 0 0 0 200 E
+20 2 1 12d12+240 2d6+3
+300 3000
+8 8 2
+BareHandAttack: 1
+E
+#5606
+halfling farmer~
+a halfling farmer~
+A halfling farmer works the fields with quiet dedication.
+~
+   This weathered halfling has the sun-browned skin and strong hands
+of someone who works the land.  Though small in stature, they're
+surprisingly strong from years of farm labor.  They wear simple work
+clothes and a wide-brimmed hat for sun protection.  There's a quiet
+contentment in their expression - the satisfaction of honest work and
+good harvests.
+~
+abln d 0 0 0 0 E
+17 4 3 9d11+180 2d5+2
+160 1600
+8 8 1
+E
+#5607
+halfling miller~
+Samwise Miller the miller~
+Samwise Miller tends to the grinding stones, covered in flour dust.
+~
+   Samwise is perpetually covered in a fine coating of flour dust that
+makes his curly hair appear prematurely gray.  He's a jovial halfling
+with strong arms from handling heavy sacks of grain.  His clothes are
+practical and show their age, but he takes great pride in producing
+the finest flour in the region.  There's flour under his fingernails
+and in his eyebrows, and he smells pleasantly of fresh bread.
+~
+abln d 0 0 0 0 E
+18 3 3 10d11+200 2d5+3
+190 1900
+8 8 1
+E
+#5608
+halfling elder mayor~
+Elder Bilbo Took~
+Elder Bilbo Took sits in his chair, contemplating village matters.
+~
+   Bilbo Took is ancient by halfling standards, with pure white hair
+and a long beard (unusual for halflings).  Despite his age, his eyes
+are sharp and intelligent, and he moves with surprising spryness.  He
+wears fine clothes befitting his position but nothing ostentatious.
+Around his neck hangs a silver chain of office.  He has the air of
+someone who has seen much and learned from all of it.
+~
+abln d 0 0 0 300 E
+21 1 0 13d12+260 2d7+4
+350 3500
+8 8 1
+BareHandAttack: 1
+E
+#5609
+halfling warrior guard~
+a halfling warrior~
+A halfling warrior practices combat forms with surprising skill.
+~
+   This halfling is lean and wiry rather than plump, with watchful eyes
+and quick reflexes.  They wear light leather armor that doesn't impede
+their natural agility, and their weapon is well-maintained.  Though
+halflings prefer peace, this one has dedicated themselves to protecting
+their community.  They move with the grace of someone trained in combat,
+quick and precise despite their small size.
+~
+abln d 0 0 0 0 E
+19 2 1 11d11+220 2d6+5
+240 2400
+8 8 1
+BareHandAttack: 4
+E
+#5610
+halfling child children~
+halfling children~
+Several halfling children play together, laughing and running about.
+~
+   These young halflings are full of energy and mischief, their faces
+flushed with excitement from their games.  They're dressed in simple,
+sturdy clothes that can withstand rough play, and their bare feet are
+grass-stained.  They seem to regard any visitors with curious but
+friendly interest, typical of children raised in a safe and loving
+community.
+~
+abln d 0 0 0 1000 E
+14 5 5 7d8+120 1d4+1
+80 800
+8 8 0
+E
+#5611
+halfling matron grandmother~
+a halfling matron~
+A kindly halfling matron watches over the children with a gentle smile.
+~
+   This elderly halfling woman embodies the grandmother archetype.  Her
+gray hair is pulled into a neat bun, and her plump figure speaks of a
+lifetime of good cooking and contentment.  She watches the children play
+with indulgent eyes, ready to comfort scraped knees or settle disputes.
+Her apron pockets are full of treats and handkerchiefs, and she radiates
+maternal warmth.
+~
+abln d 0 0 0 500 E
+18 3 2 10d11+195 2d4+2
+185 1850
+8 8 2
+E
+#5612
+halfling shepherd~
+a halfling shepherd~
+A halfling shepherd tends to a small flock nearby.
+~
+   This halfling carries a simple wooden staff and wears weather-worn
+clothes suitable for outdoor work.  They have the patient, calm demeanor
+of someone who spends much time with animals.  A loyal sheepdog stays
+close by their side, and they move with the unhurried pace of someone
+in tune with natural rhythms.  Their face is tanned from sun and wind.
+~
+abln d 0 0 0 0 E
+17 4 3 9d10+175 2d5+2
+165 1650
+8 8 1
+E
+#5613
+halfling archer hunter~
+a halfling archer~
+A halfling archer practices their aim at distant targets.
+~
+   This halfling has the keen eyes and steady hands of an expert archer.
+They're slender and wiry, built for agility rather than strength.  Their
+bow is beautifully crafted and obviously well-cared for.  They wear
+mottled green and brown clothing suitable for hunting, and move with
+the silent grace of someone accustomed to stalking prey in the forest.
+~
+abln d 0 0 0 0 E
+20 2 1 12d11+245 2d6+5
+280 2800
+8 8 1
+BareHandAttack: 5
+E
+#5614
+halfling bard musician~
+Pippin Merryfoot the bard~
+Pippin Merryfoot sits on a bench, playing a cheerful tune.
+~
+   Pippin is a young halfling with dancing eyes and an infectious smile.
+They wear colorful clothes and carry both a lute and a flute.  Music
+seems to flow naturally from them, whether it's a jaunty tavern song or
+a haunting ballad.  They have the charisma of a natural performer and
+the wit of a storyteller.  Their fingers are calloused from their
+instruments, and they seem perpetually ready to break into song.
+~
+abln d 0 0 0 100 E
+18 3 2 10d10+200 2d5+3
+200 2000
+8 8 1
+BareHandAttack: 1
+E
+#5615
+halfling rogue thief~
+a mysterious halfling~
+A mysterious halfling lounges in the shadows, watching everything.
+~
+   This halfling is dressed in dark, nondescript clothing that helps
+them blend into crowds.  They have quick eyes that notice everything,
+and nimble fingers that are suspiciously dexterous.  While not overtly
+threatening, there's something slightly dangerous about them - perhaps
+they're a reformed thief, or perhaps just someone who keeps the village's
+secrets.  They move with uncanny silence for such a small creature.
+~
+abln d 0 0 0 -300 E
+19 2 0 11d10+225 2d6+4
+260 2600
+8 8 1
+BareHandAttack: 6
+E
+$~

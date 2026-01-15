@@ -1,0 +1,25 @@
+1
+
+RACES in TempusMUD
+==================
+
+The following races are available to play:
+
+HUMAN      - Versatile and adaptable, good all-around race
+ELF        - Graceful and intelligent, natural magic users
+DWARF      - Strong and hardy, excellent warriors  
+HALFLING   - Small and dexterous, good thieves
+GNOME      - Intelligent and curious, skilled with magic
+HALF-ELF   - Mixed heritage, balanced abilities
+HALF-ORC   - Strong and tough, good fighters
+DROW ELF   - Dark elves with innate magic
+TABAXI     - Cat-like race, agile and quick
+KENDER     - Small adventurous race
+OGRE       - Large and powerful
+MINOTAUR   - Bull-headed warriors
+
+Each race has different stat modifiers and special abilities.
+
+Type 'help <racename>' for more information about a specific race.
+
+See also: HUMAN, ELF, DWARF, CLASSES

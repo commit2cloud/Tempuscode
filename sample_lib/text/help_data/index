@@ -1,1 +1,34 @@
-0
+11
+1 130 1 0 0
+Races
+races race
+2 130 1 0 0
+Commands
+commands command
+3 130 0 0 0
+Movement
+movement move walk run
+4 130 0 0 0
+Combat
+combat fight attack
+5 130 0 0 0
+Communication
+communication say tell shout
+6 130 0 0 0
+Equipment
+equipment wear wield remove
+7 130 0 0 0
+Help
+help ? topics
+8 130 0 0 0
+Skills
+skills abilities
+9 130 0 0 0
+Spells
+spells magic
+10 130 0 0 0
+Classes
+classes class
+11 0 0 5 0
+Classes
+new help entry

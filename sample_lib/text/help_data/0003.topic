@@ -1,0 +1,22 @@
+3
+
+MOVEMENT
+========
+
+You can move around the world using directional commands:
+
+  north (or n) - Move north
+  south (or s) - Move south  
+  east  (or e) - Move east
+  west  (or w) - Move west
+  up    (or u) - Move up
+  down  (or d) - Move down
+
+To see available exits, use the 'exits' command or just 'look'.
+
+Some special movement commands:
+  enter   - Enter a portal or doorway
+  open    - Open a door
+  close   - Close a door
+
+See also: COMMANDS, LOOK, EXITS

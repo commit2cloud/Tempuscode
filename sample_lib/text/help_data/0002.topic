@@ -1,0 +1,37 @@
+2
+
+COMMANDS in TempusMUD
+=====================
+
+Basic Commands:
+  help     - Display help on topics
+  who      - See who is online
+  look     - Look at your surroundings
+  score    - See your character stats
+  inventory- Check your inventory
+  equipment- See what you're wearing/wielding
+  
+Movement:
+  north/south/east/west/up/down - Move in a direction
+  (n/s/e/w/u/d for short)
+  
+Communication:
+  say      - Talk to people in the room
+  tell     - Send a private message
+  shout    - Yell to the entire area
+  
+Combat:
+  kill     - Attack a target
+  flee     - Run away from combat
+  
+Items:
+  get      - Pick up an item
+  drop     - Drop an item
+  wear     - Wear equipment
+  wield    - Wield a weapon
+  remove   - Remove equipment
+  give     - Give an item to someone
+  
+Type 'help <command>' for more details on a specific command.
+
+See also: MOVEMENT, COMBAT, COMMUNICATION

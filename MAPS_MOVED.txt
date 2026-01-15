@@ -1,0 +1,32 @@
+# 🗺️ Maps Moved!
+
+All map files have been organized in the **maps/** directory:
+
+- **maps/WORLD_MAP.md** - Complete zone connectivity (31 zones)
+- **maps/ZONE_MAPS.md** - Detailed ASCII zone layouts
+- **maps/TEMPLE_MAP.md** - Temple of Midgaard details
+- **maps/ZONE_56_MAP.md** - Bramblebrook Halfling Village (NEW!)
+- **maps/README.md** - Maps directory guide
+
+See **maps/README.md** for navigation tips and zone information.
+
+---
+
+## Recent Updates (January 15, 2026)
+
+✅ **Zone 56: Bramblebrook - Halfling Village**
+- 21 rooms (vnums 5600-5620)
+- Levels 18-22
+- Connected to Zone 15 (The Straight Path)
+- Peaceful farming community
+- Full documentation in maps/ZONE_56_MAP.md
+
+✅ **All Maps Updated**
+- World map now shows 31 zones (was 30)
+- Zone 15 no longer isolated
+- Detailed Bramblebrook layout added
+- Zone statistics updated
+
+---
+
+**Quick Navigation:** `cd maps && ls -la`

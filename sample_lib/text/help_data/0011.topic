@@ -1,0 +1,31 @@
+11 1027
+Classes
+CLASSES IN TEMPUSMUD
+====================
+
+The following classes are available to play:
+
+BASIC CLASSES (Available at creation):
+
+  MAGE       - Masters of arcane magic and devastating spells
+  CLERIC     - Divine casters and healers
+  THIEF      - Stealthy rogues skilled in subterfuge
+  WARRIOR    - Masters of melee combat and weapons
+
+ADVANCED CLASSES (Some may require remort):
+
+  BARBARIAN  - Berserker warriors with rage abilities
+  PSYCHIC    - Masters of the mind and psionic powers
+  PHYSIC     - Healers and manipulators of the body
+  CYBORG     - Technology-enhanced warriors
+  KNIGHT     - Holy warriors and paladins
+  RANGER     - Wilderness experts and trackers
+  BARD       - Performers who use music as magic
+  MONK       - Martial artists with mystical abilities
+  MERCENARY  - Hired soldiers and combat specialists
+
+Each class has unique skills, spells, and abilities.
+
+Type 'help <classname>' for more information about a specific class.
+
+See also: RACES, SKILLS, SPELLS, REMORT
