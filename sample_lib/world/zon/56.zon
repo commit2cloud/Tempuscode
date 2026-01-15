@@ -1,6 +1,6 @@
 #56
 Bramblebrook - Halfling Village~
-5620 99 2 0 0 mq 0 0 1
+5720 99 2 0 0 mq 0 0 1
 *
 * Bramblebrook - A peaceful halfling village nestled in rolling hills
 * Designed to connect Zone 15 (The Straight Path) to the main world
@@ -9,81 +9,81 @@ Bramblebrook - Halfling Village~
 * Features: 21 rooms, 16 mob types, 21 object types
 *
 * Village Square and Tavern Area
-M 0   100  5600     2  5601        halfling villager at entrance
-M 0   100  5600     3  5602        halfling villagers in square
-M 0   100  5601     1  5603        Rosie the innkeeper in tavern
-G 1   100  5602    99        ale
-E 1   100  5607    99     5        cloak
-M 0   100  5602     1  5604        head cook in kitchen
-G 1   100  5611    99        pie
-G 1   100  5600    99        bread
-E 1   100  5614    99     2        vest
-M 0   100  5614     1  5603        Pippin the bard in tavern
-G 1   100  5601    99        pipe
-G 1   100  5612    99        tobacco
-M 0   100  5600     2  5602        more villagers in square
-M 0   100  5610     4  5605        halfling children on green
-M 0   100  5611     1  5605        matron watching children
+M 0   100  5700     2  5701        halfling villager at entrance
+M 0   100  5700     3  5702        halfling villagers in square
+M 0   100  5701     1  5703        Rosie the innkeeper in tavern
+G 1   100  5702    99        ale
+E 1   100  5707    99     5        cloak
+M 0   100  5702     1  5704        head cook in kitchen
+G 1   100  5711    99        pie
+G 1   100  5700    99        bread
+E 1   100  5714    99     2        vest
+M 0   100  5714     1  5703        Pippin the bard in tavern
+G 1   100  5701    99        pipe
+G 1   100  5712    99        tobacco
+M 0   100  5700     2  5702        more villagers in square
+M 0   100  5710     4  5705        halfling children on green
+M 0   100  5711     1  5705        matron watching children
 *
 * Shops and Crafts
-M 0   100  5603     1  5609        Thorin the smith
-G 1   100  5604    99        dagger
-G 1   100  5605    99        sword
-M 0   100  5604     1  5611        Milo the shopkeeper
-G 1   100  5609    99        basket
-G 1   100  5616    99        herbs
-E 1   100  5607    99     5        cloak
-M 0   100  5605     1  5606        Marigold the herbalist
-G 1   100  5610    99        healing herb pouch
-G 1   100  5616    99        herb sprigs
-E 1   100  5607    99     5        cloak
+M 0   100  5703     1  5709        Thorin the smith
+G 1   100  5704    99        dagger
+G 1   100  5705    99        sword
+M 0   100  5704     1  5711        Milo the shopkeeper
+G 1   100  5709    99        basket
+G 1   100  5716    99        herbs
+E 1   100  5707    99     5        cloak
+M 0   100  5705     1  5706        Marigold the herbalist
+G 1   100  5710    99        healing herb pouch
+G 1   100  5716    99        herb sprigs
+E 1   100  5707    99     5        cloak
 *
 * Farms and Mill
-M 0   100  5606     2  5613        halfling farmers in fields
-G 1   100  5609    99        baskets
-M 0   100  5607     1  5614        Samwise the miller
-G 1   100  5600    99        bread
-E 1   100  5608    99     8        boots
-M 0   100  5612     1  5613        halfling shepherd in fields
-G 1   100  5615    99        sling
+M 0   100  5706     2  5713        halfling farmers in fields
+G 1   100  5709    99        baskets
+M 0   100  5707     1  5714        Samwise the miller
+G 1   100  5700    99        bread
+E 1   100  5708    99     8        boots
+M 0   100  5712     1  5713        halfling shepherd in fields
+G 1   100  5715    99        sling
 *
 * Village Leadership and Defense
-M 0   100  5608     1  5618        Elder Bilbo in his home
-G 1   100  5618    99        silver token
-E 1   100  5613    99    12        ring of luck
-M 0   100  5609     2  5620        halfling warriors training
-E 1   100  5605    99    17        sword
-E 1   100  5619    99     5        shield
-M 0   100  5613     1  5620        halfling archer training
-E 1   100  5606    99    17        bow
-E 1   100  5608    99     8        boots
+M 0   100  5708     1  5718        Elder Bilbo in his home
+G 1   100  5718    99        silver token
+E 1   100  5713    99    12        ring of luck
+M 0   100  5709     2  5720        halfling warriors training
+E 1   100  5705    99    17        sword
+E 1   100  5719    99     5        shield
+M 0   100  5713     1  5720        halfling archer training
+E 1   100  5706    99    17        bow
+E 1   100  5708    99     8        boots
 *
 * Misc Village NPCs
-M 0   100  5615     1  5608        mysterious halfling on market lane
-E 1   100  5604    99    17        dagger
-M 0   100  5600     1  5610        villager on hillside lane
-M 0   100  5600     1  5612        villager on residential lane
-M 0   100  5615     1  5615        mysterious halfling in barn
+M 0   100  5715     1  5708        mysterious halfling on market lane
+E 1   100  5704    99    17        dagger
+M 0   100  5700     1  5710        villager on hillside lane
+M 0   100  5700     1  5712        villager on residential lane
+M 0   100  5715     1  5715        mysterious halfling in barn
 *
 * Object Loads in Rooms
-O 0   100  5600     1  5603        bread in tavern
-O 0   100  5602     3  5603        ale in tavern
-O 0   100  5611     2  5604        pies in kitchen
-O 0   100  5603     1  5604        cheese in kitchen
-O 0   100  5617     2  5604        sausages in kitchen
-O 0   100  5609     1  5611        basket in shop
-O 0   100  5616     3  5606        herb sprigs in garden
-O 0   100  5610     1  5606        herb pouch in garden
-O 0   100  5600     1  5615        bread in barn
-O 0   100  5601     2  5602        pipes in square
-O 0   100  5612     2  5602        tobacco in square
-O 0   100  5607     2  5602        cloaks in square
-O 0   100  5620     2  5602        wool caps in square
-O 0   100  5604     1  5609        dagger in smithy
-O 0   100  5605     1  5609        sword in smithy
-O 0   100  5619     1  5609        shield in smithy
-O 0   100  5608     2  5620        boots in training yard
-O 0   100  5614     2  5620        vests in training yard
-O 0   100  5615     2  5620        slings in training yard
+O 0   100  5700     1  5703        bread in tavern
+O 0   100  5702     3  5703        ale in tavern
+O 0   100  5711     2  5704        pies in kitchen
+O 0   100  5703     1  5704        cheese in kitchen
+O 0   100  5717     2  5704        sausages in kitchen
+O 0   100  5709     1  5711        basket in shop
+O 0   100  5716     3  5706        herb sprigs in garden
+O 0   100  5710     1  5706        herb pouch in garden
+O 0   100  5700     1  5715        bread in barn
+O 0   100  5701     2  5702        pipes in square
+O 0   100  5712     2  5702        tobacco in square
+O 0   100  5707     2  5702        cloaks in square
+O 0   100  5720     2  5702        wool caps in square
+O 0   100  5704     1  5709        dagger in smithy
+O 0   100  5705     1  5709        sword in smithy
+O 0   100  5719     1  5709        shield in smithy
+O 0   100  5708     2  5720        boots in training yard
+O 0   100  5714     2  5720        vests in training yard
+O 0   100  5715     2  5720        slings in training yard
 S
 $

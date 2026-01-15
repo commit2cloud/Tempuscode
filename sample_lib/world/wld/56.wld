@@ -1,4 +1,4 @@
-#5600
+#5700
 Road to Bramblebrook~
    A well-worn dirt road winds gently through rolling hills covered in
 wildflowers and tall grass.  To the north, the rocky cliffs of the
@@ -9,17 +9,15 @@ and pipe-weed.
 ~
 56 0 2
 D0
-The road leads north to rocky cliffs.
 ~
 ~
-0 -1 1500
+0 -1 5719
 D2
-A cobblestone path leads south into the village.
 ~
 ~
-0 -1 5601
+0 -1 5701
 S
-#5601
+#5701
 Village Entrance~
    You stand at the northern entrance to Bramblebrook, a charming halfling
 village.  Cobblestone paths wind between cozy round-door homes built into
@@ -32,19 +30,19 @@ D0
 The road leads north out of the village.
 ~
 ~
-0 -1 5600
+0 -1 5700
 D2
 The main path continues south into the village.
 ~
 ~
-0 -1 5602
+0 -1 5702
 D3
 A narrow lane winds west between the hillside homes.
 ~
 ~
-0 -1 5610
+0 -1 5710
 S
-#5602
+#5702
 Village Square~
    The heart of Bramblebrook is a bustling square paved with smooth river
 stones.  A large oak tree provides shade in the center, with wooden benches
@@ -58,24 +56,24 @@ D0
 The path leads north toward the village entrance.
 ~
 ~
-0 -1 5601
+0 -1 5701
 D1
 The Prancing Pony Tavern entrance is to the east.
 ~
 ~
-0 -1 5603
+0 -1 5703
 D2
 The village green stretches out to the south.
 ~
 ~
-0 -1 5605
+0 -1 5705
 D3
 A cobblestone lane heads west past shops.
 ~
 ~
-0 -1 5608
+0 -1 5708
 S
-#5603
+#5703
 The Prancing Pony Tavern~
    This cozy tavern is the social hub of Bramblebrook.  The ceiling is
 low (perfect for halflings!), with exposed wooden beams and hanging
@@ -88,14 +86,14 @@ D3
 The village square is back to the west.
 ~
 ~
-0 -1 5602
+0 -1 5702
 D1
 A door leads east to the kitchen.
 ~
 ~
-0 -1 5604
+0 -1 5704
 S
-#5604
+#5704
 Tavern Kitchen~
    This bustling kitchen is a marvel of halfling efficiency.  Despite
 the low counters and small spaces, everything is meticulously organized.
@@ -108,9 +106,9 @@ D3
 The main tavern room is back to the west.
 ~
 ~
-0 -1 5603
+0 -1 5703
 S
-#5605
+#5705
 Village Green~
    A spacious grassy common area serves as the heart of community life.
 Halfling children run about playing games, while elders sit on benches
@@ -123,19 +121,19 @@ D0
 The village square is to the north.
 ~
 ~
-0 -1 5602
+0 -1 5702
 D1
 A garden path leads east.
 ~
 ~
-0 -1 5606
+0 -1 5706
 D2
 The stream is just to the south.
 ~
 ~
-0 -1 5607
+0 -1 5707
 S
-#5606
+#5706
 Herb Garden~
    This meticulously maintained garden grows a variety of herbs and
 medicinal plants.  Neat rows of basil, sage, rosemary, and thyme grow
@@ -148,9 +146,9 @@ D3
 The village green is back to the west.
 ~
 ~
-0 -1 5605
+0 -1 5705
 S
-#5607
+#5707
 Bramble Brook~
    A clear, babbling stream winds through the village, giving Bramblebrook
 its name.  The water is fresh and cold, flowing from mountain springs to
@@ -163,14 +161,14 @@ D0
 The village green lies to the north.
 ~
 ~
-0 -1 5605
+0 -1 5705
 D1
 The stream continues east toward the mill.
 ~
 ~
-0 -1 5614
+0 -1 5714
 S
-#5608
+#5708
 Market Lane~
    This charming lane is lined with small shops and workshops.  Colorful
 awnings shade the storefronts, and window boxes overflow with flowers.
@@ -182,19 +180,19 @@ D0
 Smoke rises from the smithy to the north.
 ~
 ~
-0 -1 5609
+0 -1 5709
 D1
 The village square is back to the east.
 ~
 ~
-0 -1 5602
+0 -1 5702
 D2
 A general store entrance is to the south.
 ~
 ~
-0 -1 5611
+0 -1 5711
 S
-#5609
+#5709
 Halfling Smithy~
    Despite its small scale, this smithy is well-equipped and immaculately
 kept.  The forge burns hot, and an anvil bears the marks of countless
@@ -207,9 +205,9 @@ D2
 Market Lane is back to the south.
 ~
 ~
-0 -1 5608
+0 -1 5708
 S
-#5610
+#5710
 Hillside Lane~
    This winding lane runs along the base of a grassy hill dotted with
 round halfling-holes.  Brightly painted doors in red, blue, green, and
@@ -222,14 +220,14 @@ D1
 The village entrance is back to the east.
 ~
 ~
-0 -1 5601
+0 -1 5701
 D2
 The lane continues south past more homes.
 ~
 ~
-0 -1 5612
+0 -1 5712
 S
-#5611
+#5711
 Bramblebrook General Store~
    This cramped but well-stocked shop contains an astonishing variety of
 goods.  Shelves reach from floor to ceiling, packed with everything from
@@ -242,9 +240,9 @@ D0
 Market Lane is back to the north.
 ~
 ~
-0 -1 5608
+0 -1 5708
 S
-#5612
+#5712
 Residential Lane~
    More halfling-holes line this peaceful lane, each with its own small
 garden plot.  Vegetables, flowers, and pipe-weed grow in neat rows.
@@ -257,19 +255,19 @@ D0
 The lane continues north.
 ~
 ~
-0 -1 5610
+0 -1 5710
 D2
 The lane bends south toward the farms.
 ~
 ~
-0 -1 5613
+0 -1 5713
 D3
 A narrow path climbs west into the hills.
 ~
 ~
-0 -1 5616
+0 -1 5716
 S
-#5613
+#5713
 Village Farms~
    Beyond the residential area lie the working farms that sustain
 Bramblebrook.  Fields of wheat, barley, and vegetables stretch in all
@@ -282,19 +280,19 @@ D0
 The residential lane is back to the north.
 ~
 ~
-0 -1 5612
+0 -1 5712
 D1
 The mill is to the east.
 ~
 ~
-0 -1 5614
+0 -1 5714
 D3
 A large barn stands to the west.
 ~
 ~
-0 -1 5615
+0 -1 5715
 S
-#5614
+#5714
 The Old Mill~
    A sturdy water wheel turns steadily, powered by Bramble Brook.  The
 mill building is well-maintained, with sacks of grain stacked inside
@@ -307,14 +305,14 @@ D3
 The farms are back to the west.
 ~
 ~
-0 -1 5613
+0 -1 5713
 D0
 The stream continues north.
 ~
 ~
-0 -1 5607
+0 -1 5707
 S
-#5615
+#5715
 Village Barn~
    This large barn houses the village's modest collection of livestock.
 A few dairy cows, several pigs, and numerous chickens share the space.
@@ -327,9 +325,9 @@ D1
 The farms lie back to the east.
 ~
 ~
-0 -1 5613
+0 -1 5713
 S
-#5616
+#5716
 Hill Path~
    A narrow path winds up into the grassy hills overlooking Bramblebrook.
 From this higher vantage point, you can see the entire village spread
@@ -342,14 +340,14 @@ D1
 The path leads back down to the village.
 ~
 ~
-0 -1 5612
+0 -1 5712
 D3
 The path continues west to higher ground.
 ~
 ~
-0 -1 5617
+0 -1 5717
 S
-#5617
+#5717
 Overlook Point~
    At the highest point of the hills stands a stone marker honoring the
 founders of Bramblebrook.  From here, you have a panoramic view of the
@@ -362,9 +360,9 @@ D1
 The path leads back down toward the village.
 ~
 ~
-0 -1 5616
+0 -1 5716
 S
-#5618
+#5718
 Elder's Home~
    This particularly large and well-appointed halfling-hole belongs to
 the village elder.  The round rooms are comfortable and tastefully
@@ -377,9 +375,9 @@ D2
 The door opens back to the village square.
 ~
 ~
-0 -1 5602
+0 -1 5702
 S
-#5619
+#5719
 South End of the Straight Path~
    The road from the north ends here at the edge of the Bramblebrook
 valley.  To the south, the peaceful halfling village sprawls before you,
@@ -396,9 +394,9 @@ D2
 A road leads south into the valley.
 ~
 ~
-0 -1 5600
+0 -1 5700
 S
-#5620
+#5720
 Training Yard~
    Though halflings are generally peaceful folk, they maintain this
 small training yard for defense and hunting purposes.  Straw targets
@@ -411,6 +409,6 @@ D1
 The village square is to the east.
 ~
 ~
-0 -1 5602
+0 -1 5702
 S
 $~
