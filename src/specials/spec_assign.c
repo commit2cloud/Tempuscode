@@ -78,6 +78,7 @@ const struct spec_func_data spec_list[] = {
     {"medusa", medusa, SPEC_MOB},
     {"temple_healer", temple_healer, SPEC_MOB},
     {"barbarian", barbarian, SPEC_MOB},
+    {"bard", bard, SPEC_MOB},
     {"chest_mimic", chest_mimic, SPEC_MOB},
     {"rat_mama", rat_mama, SPEC_MOB | SPEC_RES},
     {"improve_dex", improve_dex, SPEC_MOB},

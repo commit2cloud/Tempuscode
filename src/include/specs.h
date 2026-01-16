@@ -41,6 +41,7 @@ SPECIAL(asp);
 SPECIAL(medusa);
 SPECIAL(temple_healer);
 SPECIAL(barbarian);
+SPECIAL(bard);
 SPECIAL(chest_mimic);
 SPECIAL(rat_mama);
 SPECIAL(improve_dex);

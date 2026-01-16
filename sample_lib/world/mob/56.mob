@@ -16,7 +16,7 @@ abln d 0 0 0 500 E
 8 8 1
 E
 #5701
-halfling innkeeper barkeep~
+rosie halfling innkeeper barkeep goodbarrel~
 Rosie Goodbarrel the innkeeper~
 Rosie Goodbarrel stands behind the bar, polishing a glass.
 ~
@@ -67,7 +67,7 @@ abln d 0 0 0 0 E
 8 8 1
 E
 #5704
-halfling shopkeeper merchant~
+milo halfling shopkeeper merchant burrows~
 Milo Burrows the shopkeeper~
 Milo Burrows stands behind the counter, ready to assist customers.
 ~
@@ -84,7 +84,7 @@ abln d 0 0 0 0 E
 8 8 1
 E
 #5705
-halfling herbalist healer~
+marigold halfling herbalist healer brandybuck~
 Marigold Brandybuck the herbalist~
 Marigold Brandybuck tends carefully to her plants.
 ~
@@ -119,7 +119,7 @@ abln d 0 0 0 0 E
 8 8 1
 E
 #5707
-halfling miller~
+samwise halfling miller~
 Samwise Miller the miller~
 Samwise Miller tends to the grinding stones, covered in flour dust.
 ~
@@ -136,7 +136,7 @@ abln d 0 0 0 0 E
 8 8 1
 E
 #5708
-halfling elder mayor~
+bilbo halfling elder mayor took~
 Elder Bilbo Took~
 Elder Bilbo Took sits in his chair, contemplating village matters.
 ~
@@ -239,7 +239,7 @@ abln d 0 0 0 0 E
 BareHandAttack: 5
 E
 #5714
-halfling bard musician~
+pippin halfling bard musician merryfoot~
 Pippin Merryfoot the bard~
 Pippin Merryfoot sits on a bench, playing a cheerful tune.
 ~

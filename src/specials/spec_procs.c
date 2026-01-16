@@ -2063,3 +2063,75 @@ SPECIAL(weapon_lister)
     page_string(ch->desc, buf3);
     return 1;
 }
+
+SPECIAL(bard)
+{
+    struct creature *bard_mob = (struct creature *)me;
+    char *arg_copy, *target_name, *msg;
+    
+    if (spec_mode != SPECIAL_TICK && spec_mode != SPECIAL_CMD) {
+        return 0;
+    }
+
+    // Periodic song performance (every ~2 minutes on average)
+    if (spec_mode == SPECIAL_TICK && !cmd && number(0, 40) == 0) {
+        const char *songs[] = {
+            "$n strums $s lute and begins singing a cheerful tavern song.",
+            "$n plays a haunting melody on $s flute that fills the room.",
+            "$n sings a ballad about brave adventurers and distant lands.",
+            "$n performs a lively jig, encouraging others to clap along.",
+            "$n tells a humorous story between verses, drawing laughter.",
+            "$n's music fills the air with warmth and good cheer."
+        };
+        act(songs[number(0, 5)], false, bard_mob, NULL, NULL, TO_ROOM);
+        return 1;
+    }
+
+    // Respond to sayto (>) command
+    if (spec_mode == SPECIAL_CMD && (CMD_IS("sayto") || CMD_IS(">"))) {
+        // Make a copy of the argument to parse
+        arg_copy = tmp_strdup(argument);
+        skip_spaces(&arg_copy);
+        
+        // Extract the first word (target name)
+        target_name = tmp_getword(&arg_copy);
+        if (!target_name || !*target_name) {
+            return 0;
+        }
+        
+        // Check if they're talking to this bard
+        if (!isname(target_name, bard_mob->player.name)) {
+            return 0;
+        }
+        
+        // Get the rest of the message
+        skip_spaces(&arg_copy);
+        msg = arg_copy;
+        
+        if (!msg || !*msg) {
+            perform_say(bard_mob, "say", "Yes? What can I do for you?");
+            return 1;
+        }
+        
+        // Check for keywords in the message
+        if (strstr(msg, "song") || strstr(msg, "music") || strstr(msg, "play")) {
+            perform_say(bard_mob, "say", 
+                "I know songs of heroes and halflings, of dragons and distant lands!");
+            return 1;
+        } else if (strstr(msg, "story") || strstr(msg, "tale")) {
+            perform_say(bard_mob, "say",
+                "Ah, I have stories aplenty! Tales of adventure that would make your toes curl!");
+            return 1;
+        } else if (strstr(msg, "bramblebrook") || strstr(msg, "village") || strstr(msg, "halfling")) {
+            perform_say(bard_mob, "say",
+                "Bramblebrook is a peaceful place, full of good folk and good food. You're welcome here, friend!");
+            return 1;
+        } else {
+            perform_say(bard_mob, "say",
+                "That's an interesting question! Perhaps you'd like to hear a song about it?");
+            return 1;
+        }
+    }
+
+    return 0;
+}
